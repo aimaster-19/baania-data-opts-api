@@ -292,7 +292,7 @@ export const mongooseProjectReadSchema = new mongoose.Schema({
     },
     website: { type: String },
     exreview: { type: String },
-    livingscore: { type: String }
+    livingscore: { type: mongoose.Schema.Types.Mixed }
   },
   geopoint: {
     coordinates: [{ type: Number }],
