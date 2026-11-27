@@ -219,7 +219,8 @@ export const mongooseUnittypeSchema = new mongoose.Schema({
     developer: {
       id: { type: Number },
       name_th: { type: String },
-      name_en: { type: String }
+      name_en: { type: String },
+      keyId: { type: String }
     },
 
     detail: {
